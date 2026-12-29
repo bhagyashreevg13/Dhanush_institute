@@ -1,0 +1,193 @@
+{
+  "lang": "en",
+  "brand": "Shree Dhanush Institute of Commerce and Computer",
+  "brandShort": "SHREE DHANUSH",
+  "brandSub": "INSTITUTE OF COMMERCE AND COMPUTER",
+  "location": "Hagari Bommana Halli, Karnataka",
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "contact": "Contact Us",
+    "enquire": "Contact",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "switch": "ಕನ್ನಡ",
+    "skip": "Skip to content"
+  },
+  "home": {
+    "eyebrow": "Practical skills for your next step",
+    "title": "Learn skills.\nBuild your future.",
+    "intro": "Computer, typing and stenography courses at Shree Dhanush Institute of Commerce and Computer in Hagari Bommana Halli, Karnataka.",
+    "primary": "Explore courses",
+    "secondary": "Contact the institute",
+    "photo": "Computer classroom at Shree Dhanush Institute",
+    "photoNote": "Computer classroom",
+    "aboutLabel": "About the institute",
+    "aboutTitle": "Practical learning, close to home.",
+    "about": "Shree Dhanush Institute of Commerce and Computer is located near the post office, Ramanagara Circle, Hagari Bommana Halli. The supplied flyer lists computer, typing and stenography training.",
+    "galleryLabel": "Institute classrooms",
+    "photos": [
+      {
+        "alt": "Typewriters arranged in the institute room",
+        "caption": "Typewriting practice room"
+      },
+      {
+        "alt": "Rows of typewriters in the institute room",
+        "caption": "Typewriting practice room"
+      }
+    ],
+    "highLabel": "Highlights from the supplied flyer",
+    "highTitle": "Learn through theory and practice.",
+    "highlights": [
+      {
+        "title": "Computer courses",
+        "text": "Basic Information, Nudi, MS Office, Tally ERP 9 and Graphic Designing are listed in the supplied course information."
+      },
+      {
+        "title": "KSEAB Board approval",
+        "text": "The supplied flyer states “Approved by KSEAB Board.” Confirm the current approval wording before publication."
+      },
+      {
+        "title": "Training and certificates",
+        "text": "The flyer mentions theory and practical training, affordable fees and certificates provided. Confirm course-specific details with the institute."
+      }
+    ],
+    "previewLabel": "Courses",
+    "previewTitle": "Choose a practical skill to learn.",
+    "previewText": "Browse the computer, typing and stenography courses listed by the institute. Ask the institute for current schedules and course details.",
+    "previewCta": "View courses",
+    "previewNote": "Computer · Typewriting · Stenography",
+    "ctaTitle": "Ready to ask about a course?",
+    "ctaText": "Call the institute or visit the location in Hagari Bommana Halli.",
+    "cta": "See contact details",
+    "footerLine": "Course and contact details transcribed from the supplied flyer."
+  },
+  "courses": {
+    "eyebrow": "Explore the listed courses",
+    "title": "Computer, typing and stenography.",
+    "intro": "These course names come from the supplied institute flyer. Duration, eligibility and fees were not provided; please contact the institute for current details.",
+    "categoryComputer": "Computer",
+    "categoryTyping": "Typewriting",
+    "categorySteno": "Stenography",
+    "duration": "Duration",
+    "eligibility": "Eligibility",
+    "detailsPending": "Contact the institute",
+    "ask": "Ask about this course",
+    "items": [
+      {
+        "title": "Basic Information",
+        "category": "Computer",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Listed under computer courses in the supplied flyer. Ask the institute for the syllabus and current batch details."
+      },
+      {
+        "title": "Nudi",
+        "category": "Computer",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Kannada typing software course listed in the supplied flyer. Confirm the current course outline with the institute."
+      },
+      {
+        "title": "MS Office",
+        "category": "Computer",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Listed under computer courses in the supplied flyer. Ask about the applications and topics covered."
+      },
+      {
+        "title": "Tally ERP 9",
+        "category": "Computer",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Listed under computer courses in the supplied flyer. Contact the institute for current course and software-version details."
+      },
+      {
+        "title": "Graphic Designing",
+        "category": "Computer",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Topics listed for this course include an introduction to GDC, Corel Draw, InDesign and Photoshop.",
+        "topics": [
+          "Introduction to GDC",
+          "Corel Draw",
+          "InDesign",
+          "Photoshop"
+        ]
+      },
+      {
+        "title": "Kannada / English Typewriting — Junior",
+        "category": "Typewriting",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Junior-level Kannada and English typewriting are listed in the supplied flyer."
+      },
+      {
+        "title": "Kannada / English Typewriting — Senior",
+        "category": "Typewriting",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Senior-level Kannada and English typewriting are listed in the supplied flyer."
+      },
+      {
+        "title": "Kannada / English Stenography — Junior",
+        "category": "Stenography",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Junior-level Kannada and English stenography are listed in the supplied flyer."
+      },
+      {
+        "title": "Kannada / English Stenography — Senior",
+        "category": "Stenography",
+        "duration": "Contact the institute",
+        "eligibility": "Contact the institute",
+        "description": "Senior-level Kannada and English stenography are listed in the supplied flyer."
+      }
+    ],
+    "help": "For current schedules, eligibility and fees, call the institute using the numbers on the Contact page."
+  },
+  "contact": {
+    "eyebrow": "Contact the institute",
+    "title": "Get in touch.",
+    "intro": "Call the institute or visit the address below for course and admission information.",
+    "personLabel": "Contact person",
+    "person": "Monika M S",
+    "phoneLabel": "Phone",
+    "phones": [
+      "7899644606",
+      "9611440598"
+    ],
+    "emailLabel": "Email",
+    "emailValue": "shreedhanushinstitute22@gmail.com",
+    "addressLabel": "Address",
+    "address": "Near post office, Ramanagara Circle, Hagari Bommana Halli, Karnataka",
+    "instagramLabel": "Instagram",
+    "instagramUrl": "https://www.instagram.com/shree_dhanush_instute_computer/",
+    "instagramProfile": "@shree_dhanush_instute_computer",
+    "formEyebrow": "Enquiry form",
+    "formTitle": "Send an enquiry",
+    "formIntro": "This draft form does not send or store messages. It needs a form service endpoint before enquiries can be received.",
+    "name": "Full name",
+    "phoneField": "Phone number",
+    "emailField": "Email address",
+    "interest": "Interested course",
+    "choose": "Choose a course",
+    "message": "Message",
+    "nameHint": "Enter your name.",
+    "phoneHint": "Enter a valid phone number.",
+    "emailHint": "Enter a valid email address.",
+    "interestHint": "Choose a course or select Other.",
+    "messageHint": "Enter a short message.",
+    "other": "Other / not sure yet",
+    "send": "Send enquiry",
+    "notSent": "Your details look complete, but nothing was sent. Connect a form service before accepting enquiries.",
+    "setup": "Form setup required — no endpoint is connected.",
+    "qrTitle": "Production QR code",
+    "qrText": "The QR code will be created only after the final production homepage URL is available.",
+    "qrPending": "Waiting for production URL",
+    "whatsappLabel": "WhatsApp",
+    "whatsappUrl": "https://wa.me/917899644606",
+    "whatsappNumber": "7899644606",
+    "whatsappAction": "Chat with the institute"
+  }
+}
