@@ -19,7 +19,7 @@ The server command only serves local files. It does not publish the website.
 - `content.kn.json` contains Kannada page copy. Save both files as UTF-8.
 - Course names and public contact details were transcribed from the supplied flyer. Duration, eligibility and fees were not provided, so the site asks visitors to contact the institute for those details.
 - The flyer states that the institute is approved by the KSEAB Board, and that affordable fees and certificates are provided. Confirm the current approval wording and course-specific details before publication.
-- Replace the CSS campus illustration with genuine institution photos when available. The supplied image is a flyer, not a campus photo.
+- The home page opens with the supplied institute banner in a full-screen carousel. All six supplied photos keep their complete image visible on a clean neutral background. The carousel advances automatically and has small, accessible dot controls for selecting slides.
 - The Instagram profile link was supplied, but its profile content could not be accessed during this draft.
 - The language choice is saved in the browser and follows the visitor between these pages.
 
@@ -29,7 +29,7 @@ The enquiry form has been removed. The contact page displays the phone numbers, 
 
 ## QR code
 
-No QR code is generated in this draft. Generate downloadable SVG and high-resolution PNG only after the final production homepage is live, and point both files directly to that production homepage. Print-test the QR at its final size on the flex banner and pamphlet, with the white quiet zone intact, using more than one phone and under realistic lighting.
+The final production homepage is `https://dhanushinstitute.vercel.app/`. The QR exports are `assets/shree-dhanush-institute-qr.svg` and `assets/shree-dhanush-institute-qr.png` (2160 × 2160). Both point directly to that homepage and include a white quiet zone. Print-test the QR at its final size on the flex banner and pamphlet with more than one phone and under realistic lighting.
 
 ## Git safety
 

@@ -25,17 +25,6 @@
     "aboutLabel": "About the institute",
     "aboutTitle": "Practical learning, close to home.",
     "about": "Shree Dhanush Institute of Commerce and Computer is located near the post office, Ramanagara Circle, Hagari Bommana Halli. The supplied flyer lists computer, typing and stenography training.",
-    "galleryLabel": "Institute classrooms",
-    "photos": [
-      {
-        "alt": "Typewriters arranged in the institute room",
-        "caption": "Typewriting practice room"
-      },
-      {
-        "alt": "Rows of typewriters in the institute room",
-        "caption": "Typewriting practice room"
-      }
-    ],
     "highLabel": "Highlights from the supplied flyer",
     "highTitle": "Learn through theory and practice.",
     "highlights": [
@@ -60,7 +49,47 @@
     "ctaTitle": "Ready to ask about a course?",
     "ctaText": "Call the institute or visit the location in Hagari Bommana Halli.",
     "cta": "See contact details",
-    "footerLine": "Course and contact details transcribed from the supplied flyer."
+    "footerLine": "Course and contact details transcribed from the supplied flyer.",
+    "carouselLabel": "Institute gallery",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "slideCounter": "Image {current} of {total}",
+    "carouselImages": [
+      {
+        "src": "assets/institute-course-banner.jpeg",
+        "alt": "Shree Dhanush Institute course and contact banner",
+        "caption": "Shree Dhanush Institute of Commerce and Computer",
+        "fit": "contain"
+      },
+      {
+        "src": "assets/classroom-teaching-session.jpeg",
+        "alt": "Teacher leading a classroom session at the institute",
+        "caption": "Classroom learning at the institute"
+      },
+      {
+        "src": "assets/computer-class-in-session.jpeg",
+        "alt": "Students attending a computer class at the institute",
+        "caption": "Computer class in session"
+      },
+      {
+        "src": "assets/computer-classroom.jpeg",
+        "alt": "Computers and desks in the institute classroom",
+        "caption": "Computer learning room"
+      },
+      {
+        "src": "assets/typewriting-room-one.jpeg",
+        "alt": "Typewriters arranged in the institute typewriting room",
+        "caption": "Typewriting practice room"
+      },
+      {
+        "src": "assets/typewriting-room-two.jpeg",
+        "alt": "Rows of typewriters in the institute typewriting room",
+        "caption": "Typewriting practice room"
+      }
+    ],
+    "pauseSlides": "Pause slideshow",
+    "playSlides": "Play slideshow",
+    "slideLabel": "Go to image {number}"
   },
   "courses": {
     "eyebrow": "Explore the listed courses",

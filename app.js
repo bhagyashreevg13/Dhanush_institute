@@ -25,9 +25,8 @@ function footer(c) {
 }
 function home(c) {
   const h = c.home;
-  return `<main id="main"><section class="hero wrap"><div class="hero-copy"><p class="eyebrow"><span></span>${escapeHtml(h.eyebrow)}</p><h1>${escapeHtml(h.title).replace("\n", "<br>")}</h1><p class="lead">${escapeHtml(h.intro)}</p><div class="actions"><a class="button dark" href="courses.html">${escapeHtml(h.primary)} ${arrow}</a><a class="underlink" href="contact.html">${escapeHtml(h.secondary)} <span aria-hidden="true">↓</span></a></div><div class="location-chip"><span class="pin" aria-hidden="true">⌖</span><span>${escapeHtml(c.location)}</span></div></div><div class="hero-photo"><img src="assets/computer-classroom.jpeg" alt="${escapeHtml(h.photo)}" fetchpriority="high"><span class="photo-caption">${escapeHtml(h.photoNote)}</span></div></section>
+  return `<main id="main"><section class="hero wrap"><div class="hero-copy"><p class="eyebrow"><span></span>${escapeHtml(h.eyebrow)}</p><h1>${escapeHtml(h.title).replace("\n", "<br>")}</h1><p class="lead">${escapeHtml(h.intro)}</p><div class="actions"><a class="button dark" href="courses.html">${escapeHtml(h.primary)} ${arrow}</a><a class="underlink" href="contact.html">${escapeHtml(h.secondary)} <span aria-hidden="true">↓</span></a></div><div class="location-chip"><span class="pin" aria-hidden="true">⌖</span><span>${escapeHtml(c.location)}</span></div></div><section class="hero-carousel" aria-roledescription="carousel" aria-label="${escapeHtml(h.carouselLabel)}"><div class="carousel-frame">${h.carouselImages.map((slide, index) => `<figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="${index + 1} ${escapeHtml(h.slideCounter.split(" ")[0])}" ${index === 0 ? "" : "hidden"} aria-hidden="${index === 0 ? "false" : "true"}"><img class="carousel-image ${slide.fit === "contain" ? "contain" : ""}" src="${escapeHtml(slide.src)}" alt="${escapeHtml(slide.alt)}" ${index === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}><figcaption>${escapeHtml(slide.caption)}</figcaption></figure>`).join("")}</div><div class="carousel-controls"><button class="carousel-prev" type="button" aria-label="${escapeHtml(h.previousImage)}">‹</button><p class="carousel-status" aria-live="polite" aria-atomic="true">${escapeHtml(h.slideCounter.replace("{current}", "1").replace("{total}", String(h.carouselImages.length)))}</p><button class="carousel-next" type="button" aria-label="${escapeHtml(h.nextImage)}">›</button></div></section></section>
   <section class="intro wrap"><p class="eyebrow"><span></span>${escapeHtml(h.aboutLabel)}</p><div class="intro-grid"><h2>${escapeHtml(h.aboutTitle)}</h2><p>${escapeHtml(h.about)}</p></div></section>
-  <section class="facility-gallery wrap" aria-label="${escapeHtml(h.galleryLabel)}"><p class="eyebrow"><span></span>${escapeHtml(h.galleryLabel)}</p><div class="gallery-grid">${h.photos.map((photo, index) => `<figure><img src="assets/typewriting-room-${index === 0 ? "one" : "two"}.jpeg" alt="${escapeHtml(photo.alt)}" loading="lazy"><figcaption>${escapeHtml(photo.caption)}</figcaption></figure>`).join("")}</div></section>
   <section class="highlights"><div class="wrap"><p class="eyebrow"><span></span>${escapeHtml(h.highLabel)}</p><h2>${escapeHtml(h.highTitle)}</h2><div class="highlight-grid">${h.highlights.map((item, index) => `<article class="highlight"><span class="count">0${index + 1}</span><div class="spark" aria-hidden="true">${["✳", "↗", "◌"][index]}</div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.text)}</p></article>`).join("")}</div></div></section>
   <section class="course-preview wrap"><div><p class="eyebrow"><span></span>${escapeHtml(h.previewLabel)}</p><h2>${escapeHtml(h.previewTitle)}</h2><p>${escapeHtml(h.previewText)}</p><a class="button outline" href="courses.html">${escapeHtml(h.previewCta)} ${arrow}</a></div><div class="preview-note"><span aria-hidden="true">✳</span><p>${escapeHtml(h.previewNote)}</p></div></section>
   <section class="final-cta"><div class="wrap"><p class="eyebrow"><span></span>${escapeHtml(c.contact.eyebrow)}</p><h2>${escapeHtml(h.ctaTitle)}</h2><p>${escapeHtml(h.ctaText)}</p><a class="button light" href="contact.html">${escapeHtml(h.cta)} ${arrow}</a></div></section></main>`;
@@ -59,6 +58,73 @@ function wireInteractions(c) {
   document.querySelectorAll(".nav a").forEach((link) => link.addEventListener("click", () => {
     localStorage.setItem("dic-language", currentLanguage);
   }));
+  const carousel = document.querySelector(".hero-carousel");
+  if (carousel) {
+    const slides = [...carousel.querySelectorAll(".carousel-slide")];
+    const status = carousel.querySelector(".carousel-status");
+    const frame = carousel.querySelector(".carousel-frame");
+    const track = document.createElement("div");
+    track.className = "carousel-track";
+    slides.forEach((slide) => {
+      slide.hidden = false;
+      track.append(slide);
+    });
+    frame.append(track);
+    const hero = carousel.closest(".hero");
+    const heroCopy = hero?.querySelector(".hero-copy");
+    hero?.classList.add("hero-full");
+    const siteHeader = document.querySelector(".header");
+    if (siteHeader) hero?.style.setProperty("--site-header-height", `${siteHeader.offsetHeight}px`);
+    slides.forEach((slide) => {
+      const image = slide.querySelector(".carousel-image");
+      if (image) {
+        image.loading = "eager";
+        const backdrop = document.createElement("div");
+        backdrop.className = "carousel-backdrop";
+        backdrop.setAttribute("aria-hidden", "true");
+        backdrop.style.backgroundImage = `url("${image.src}")`;
+        slide.prepend(backdrop);
+      }
+    });
+    const pagination = document.createElement("div");
+    pagination.className = "carousel-pagination";
+    pagination.setAttribute("role", "group");
+    pagination.setAttribute("aria-label", c.home.carouselLabel);
+    const indicators = slides.map((_, index) => {
+      const button = document.createElement("button");
+      button.className = "carousel-indicator";
+      button.type = "button";
+      button.textContent = "";
+      button.setAttribute("aria-label", c.home.slideLabel.replace("{number}", String(index + 1)));
+      button.addEventListener("click", () => {
+        showSlide(index);
+      });
+      pagination.append(button);
+      return button;
+    });
+    carousel.append(pagination);
+    let current = 0;
+    let timer = null;
+    const startTimer = () => {
+      clearInterval(timer);
+      timer = setInterval(() => showSlide(current + 1), 4500);
+    };
+    const showSlide = (index) => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        const active = slideIndex === current;
+        slide.hidden = false;
+        slide.setAttribute("aria-hidden", String(!active));
+        slide.setAttribute("aria-label", c.home.slideCounter.replace("{current}", String(slideIndex + 1)).replace("{total}", String(slides.length)));
+        indicators[slideIndex].setAttribute("aria-current", String(active));
+      });
+      track.style.transform = `translateX(-${current * 100}%)`;
+      if (heroCopy) heroCopy.hidden = current === 0;
+      status.textContent = c.home.slideCounter.replace("{current}", String(current + 1)).replace("{total}", String(slides.length));
+    };
+    showSlide(0);
+    startTimer();
+  }
 }
 async function render() {
   const c = await loadContent(currentLanguage);
