@@ -82,3 +82,14 @@
 .hero-full .carousel-indicator:before{content:"";display:block;width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.62);box-shadow:0 1px 4px rgba(0,0,0,.32);transition:width 220ms ease,background-color 220ms ease}
 .hero-full .carousel-indicator[aria-current="true"]:before{width:10px;height:10px;background:#fff}
 .hero-full .carousel-indicator:focus-visible{outline:2px solid #fff;outline-offset:1px}
+
+/* On phones, match the frame to each photo's own ratio to remove letterbox gaps. */
+@media(max-width:600px){
+  .hero.hero-full{height:auto;min-height:0;overflow:visible}
+  .hero-full .hero-carousel{position:relative;inset:auto;width:100%;height:auto}
+  .hero-full .carousel-frame{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:var(--mobile-slide-ratio,1280 / 470);overflow:hidden}
+  .hero-full .carousel-track{position:absolute;inset:0;width:100%;height:100%}
+  .hero-full .carousel-slide{position:relative;inset:auto;flex:0 0 100%;width:100%;height:100%}
+  .hero-full .carousel-image,.hero-full .carousel-image.contain{width:100%;height:100%;object-fit:contain}
+}
+@media(max-width:600px){.hero-full .carousel-slide figcaption{display:none}}

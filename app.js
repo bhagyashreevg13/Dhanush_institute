@@ -105,6 +105,18 @@ function wireInteractions(c) {
     carousel.append(pagination);
     let current = 0;
     let timer = null;
+    const updateMobileFrameAspect = () => {
+      if (!window.matchMedia("(max-width: 600px)").matches) {
+        frame.style.removeProperty("--mobile-slide-ratio");
+        return;
+      }
+      const image = slides[current]?.querySelector(".carousel-image");
+      if (image?.naturalWidth && image?.naturalHeight) {
+        frame.style.setProperty("--mobile-slide-ratio", `${image.naturalWidth} / ${image.naturalHeight}`);
+      }
+    };
+    slides.forEach((slide) => slide.querySelector(".carousel-image")?.addEventListener("load", updateMobileFrameAspect));
+    window.addEventListener("resize", updateMobileFrameAspect);
     const startTimer = () => {
       clearInterval(timer);
       timer = setInterval(() => showSlide(current + 1), 4500);
@@ -119,6 +131,7 @@ function wireInteractions(c) {
         indicators[slideIndex].setAttribute("aria-current", String(active));
       });
       track.style.transform = `translateX(-${current * 100}%)`;
+      updateMobileFrameAspect();
       if (heroCopy) heroCopy.hidden = current === 0;
       status.textContent = c.home.slideCounter.replace("{current}", String(current + 1)).replace("{total}", String(slides.length));
     };
